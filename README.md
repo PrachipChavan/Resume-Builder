@@ -1,4 +1,5 @@
 # 📄 Streamlit Interactive Resume Builder
+<img width="1915" height="867" alt="image" src="https://github.com/user-attachments/assets/a224fc8e-2012-419e-9865-398952d823a1" />
 
 A beautiful, interactive, and modern web application built with Python and Streamlit that allows users to create, preview, and download a professional resume in real time.
 
@@ -77,7 +78,3 @@ Ensure you have **Python 3.8 or higher** installed.
 4. Open your browser and navigate to `http://localhost:8501`.
 
 ---
-
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
